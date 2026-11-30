@@ -1110,3 +1110,137 @@
   tags: [gpu, mcp]
   b2_integration: ""
   last_verified: 2026-11-19
+
+# ---------------- Music and Sound Generation APIs (expansion 2026-11-30) ----------------
+
+- name: Google Lyria
+  url: https://ai.google.dev/gemini-api/docs/music-generation
+  description: Music generation models in the Gemini API (Lyria 3 Clip preview for 30-second clips, Lyria 3.5 for full songs) producing 44.1 kHz stereo MP3 from text or images, plus Lyria RealTime for streaming. Python and JavaScript SDKs.
+  category: music-and-sound-generation-apis
+  sdks:
+    - {language: Python}
+    - {language: JavaScript}
+  b2_integration: ""
+  last_verified: 2026-11-30
+
+# ---------------- Open Source TTS Models (expansion 2026-11-30) ----------------
+
+- name: Kyutai Pocket TTS
+  url: https://github.com/kyutai-labs/pocket-tts
+  description: CPU-friendly text-to-speech with voice cloning and audio streaming, via pip install, a Python API, and a CLI. Supports English, French, German, Portuguese, Italian, Spanish, and Dutch.
+  category: open-source-tts-models
+  github: kyutai-labs/pocket-tts
+  license: MIT
+  sdks:
+    - {language: Python (pip install pocket-tts)}
+  b2_integration: ""
+  last_verified: 2026-11-30
+
+- name: Higgs Audio
+  url: https://github.com/boson-ai/higgs-audio
+  docs_url: https://docs.boson.ai/models/higgs-audio-tts/overview
+  description: Boson AI text-audio foundation models for expressive multi-speaker speech. Repo code (v2/v2.5) is Apache-2.0; v3 TTS weights and hosted API are separate, with v3 weights under a non-commercial license.
+  category: open-source-tts-models
+  github: boson-ai/higgs-audio
+  license: Apache-2.0
+  sdks:
+    - {language: Python}
+  b2_integration: ""
+  last_verified: 2026-11-30
+
+# ---------------- Voice Agent Frameworks (expansion 2026-11-30) ----------------
+
+- name: TEN Framework
+  url: https://github.com/TEN-framework/ten-framework
+  description: Open-source framework for real-time conversational voice AI agents. Licensed Apache 2.0 with added conditions, including no hosting on end-user devices and no competing offering to Agora's.
+  category: voice-agent-frameworks
+  github: TEN-framework/ten-framework
+  license: Apache-2.0 with additional conditions
+  b2_integration: ""
+  last_verified: 2026-11-30
+
+- name: Kyutai Unmute
+  url: https://github.com/kyutai-labs/unmute
+  description: Modular voice-chat system that wraps any text LLM with Kyutai's streaming speech-to-text and text-to-speech models over a WebSocket backend.
+  category: voice-agent-frameworks
+  github: kyutai-labs/unmute
+  license: MIT
+  b2_integration: ""
+  last_verified: 2026-11-30
+
+# ---------------- Real-Time Audio Infrastructure (expansion 2026-11-30) ----------------
+
+- name: mediasoup
+  url: https://mediasoup.org
+  description: Open-source WebRTC SFU usable as a Node.js module or Rust crate, with client libraries for browsers and native apps.
+  category: real-time-audio-infrastructure
+  github: versatica/mediasoup
+  license: ISC
+  sdks:
+    - {language: Node}
+    - {language: Rust}
+  b2_integration: ""
+  last_verified: 2026-11-30
+
+- name: Cloudflare Realtime
+  url: https://developers.cloudflare.com/realtime/
+  description: WebRTC SFU, TURN relay, and RealtimeKit meeting SDKs for web and mobile, with a WebSocket adapter for exchanging PCM audio with external services.
+  category: real-time-audio-infrastructure
+  b2_integration: ""
+  last_verified: 2026-11-30
+
+# ---------------- GPU Cloud Providers (expansion 2026-11-30) ----------------
+
+- name: Together AI
+  url: https://www.together.ai
+  docs_url: https://docs.together.ai/docs/inference/text-to-speech/overview
+  description: Serverless inference platform with text-to-speech endpoints (Kokoro-82M, Orpheus 3B, Cartesia Sonic) over REST and a WebSocket streaming API.
+  category: gpu-cloud-providers
+  b2_integration: ""
+  last_verified: 2026-11-30
+
+- name: Baseten
+  url: https://www.baseten.co
+  docs_url: https://www.baseten.co/library/
+  description: Model-serving platform whose model library includes Orpheus TTS and Whisper, deployed with the open-source Truss packaging framework.
+  category: gpu-cloud-providers
+  github: basetenlabs/truss
+  sdks:
+    - {language: Python}
+  b2_integration: ""
+  last_verified: 2026-11-30
+
+# ---------------- Evaluation and Observability (expansion 2026-11-30) ----------------
+
+- name: EVA
+  url: https://github.com/ServiceNow/eva
+  description: Open-source framework that scores multi-turn spoken voice-agent conversations on task accuracy and conversational experience, for cascaded and audio-native systems.
+  category: evaluation-and-observability
+  github: ServiceNow/eva
+  license: MIT
+  sdks:
+    - {language: Python}
+  b2_integration: ""
+  last_verified: 2026-11-30
+
+# ---------------- Audio Processing (expansion 2026-11-30) ----------------
+
+- name: sherpa-onnx
+  url: https://github.com/k2-fsa/sherpa-onnx
+  description: Offline, on-device speech toolkit covering TTS, speech recognition, VAD, and speaker diarization via ONNX Runtime, with bindings for many languages.
+  category: audio-processing
+  github: k2-fsa/sherpa-onnx
+  license: Apache-2.0
+  b2_integration: ""
+  last_verified: 2026-11-30
+
+- name: Silero VAD
+  url: https://github.com/snakers4/silero-vad
+  description: Pre-trained voice activity detection model for detecting speech in audio streams.
+  category: audio-processing
+  github: snakers4/silero-vad
+  license: MIT
+  sdks:
+    - {language: Python (pip install silero-vad)}
+  b2_integration: ""
+  last_verified: 2026-11-30

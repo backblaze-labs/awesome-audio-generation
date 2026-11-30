@@ -60,7 +60,7 @@ Maintained by [Backblaze](https://www.backblaze.com).
 > Hosted APIs for music, background audio, and sound-effect generation.
 
 - **[Beatoven.ai](https://www.beatoven.ai)** – Royalty-free background music from text/mood descriptions. REST API with Python SDK. [Docs](https://github.com/Beatoven/public-api) | SDK: Python
-- **[Google Lyria](https://ai.google.dev/gemini-api/docs/music-generation)** – Music generation models in the Gemini API (Lyria 3 Clip preview for 30-second clips, Lyria 3.5 for full songs) producing 44.1 kHz stereo MP3 from text or images, plus Lyria RealTime for streaming. Python and JavaScript SDKs. SDK: Python, JavaScript
+- **[Google Lyria](https://ai.google.dev/gemini-api/docs/music-generation)** – Music generation models in the Gemini API (Lyria 3 Clip and Lyria 3 Pro in preview, Lyria 3.5 for longer songs, experimental Lyria RealTime for streaming) producing 44.1 kHz stereo audio from text or images. Python, JavaScript, Go, and Java SDKs. SDK: Python, JavaScript, Go, Java
 - **[Soundraw](https://soundraw.io)** – Enterprise/B2B royalty-free music generation. Up to 1000 songs/month via API. [Docs](https://discover.soundraw.io/api)
 - **[Stability AI (Stable Audio)](https://stability.ai/stable-audio)** – Commercial Stable Audio 2.5 model for music and sound generation. Also available on Replicate and fal.ai.
 - **[Suno](https://suno.com)** – Leading music generation (V5 model). No official public API as of early 2026; beta/partner access only.
@@ -84,9 +84,9 @@ Maintained by [Backblaze](https://www.backblaze.com).
 - **[ChatTTS](https://github.com/2noise/ChatTTS)** – Conversational TTS with multi-speaker synthesis, prosody control, and emotion tags (laughter, pauses). pip install. 39k stars. Code AGPL-3.0; model weights CC-BY-NC-4.0 (non-commercial). [Docs](https://huggingface.co/2Noise/ChatTTS) | SDK: Python
 - **[CosyVoice (FunAudioLLM)](https://github.com/FunAudioLLM/CosyVoice)** – Alibaba/FunAudioLLM multilingual TTS. CosyVoice2 streaming at 150ms latency; CosyVoice3 (Dec 2025) adds RL-tuned voice quality. 9+ languages, zero-shot cloning. [Docs](https://huggingface.co/FunAudioLLM/CosyVoice2-0.5B) | SDK: Python
 - **[Dia (Nari Labs)](https://github.com/nari-labs/dia)** – 1.6B-param dialogue TTS. Generates multi-speaker audio with nonverbal cues (laughter, sighs) in one pass. Voice cloning via audio prompt. Apache-2.0. [Docs](https://huggingface.co/nari-labs/Dia-1.6B) | SDK: Python
-- **[Higgs Audio](https://github.com/boson-ai/higgs-audio)** – Boson AI text-audio foundation models for expressive multi-speaker speech. Repo code (v2/v2.5) is Apache-2.0; v3 TTS weights and hosted API are separate, with v3 weights under a non-commercial license. [Docs](https://docs.boson.ai/models/higgs-audio-tts/overview) | SDK: Python
+- **[Higgs Audio](https://github.com/boson-ai/higgs-audio)** – Boson AI expressive multi-speaker speech models. Repo code is Apache-2.0; model weights are licensed separately (v2: Boson community license based on Llama 3; v3, now Higgs TTS 3: research and non-commercial). Hosted API available. [Docs](https://docs.boson.ai/models/higgs-tts/overview) | SDK: Python
 - **[IndexTTS](https://github.com/index-tts/index-tts)** – Zero-shot TTS with duration control and emotion-timbre disentanglement. IndexTTS-2 adds multilingual support (Chinese, English, Japanese, Spanish). Bilibili model license. [Docs](https://index-tts.github.io/)
-- **[Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts)** – CPU-friendly text-to-speech with voice cloning and audio streaming, via pip install, a Python API, and a CLI. Supports English, French, German, Portuguese, Italian, Spanish, and Dutch. SDK: Python (pip install pocket-tts)
+- **[Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts)** – CPU-friendly text-to-speech with voice cloning and audio streaming, via pip install pocket-tts, a Python API, and a CLI. Supports English, French, German, Portuguese, Italian, Spanish, and Dutch. SDK: Python
 - **[MOSS-TTS (OpenMOSS)](https://github.com/OpenMOSS/MOSS-TTS)** – Open-source TTS model family (Apache-2.0). Five variants covering voice cloning, dialogue, voice design, realtime streaming, and sound effects. 20 languages; MOSS-TTS-Nano runs on 4 CPU cores. Launched Feb 2026. [Docs](https://huggingface.co/collections/OpenMOSS/moss-tts-family) | SDK: Python
 - **[Orpheus-TTS](https://github.com/canopyai/Orpheus-TTS)** – Llama-3B-based TTS with guided emotion tags (laughter, sighs, etc.), zero-shot voice cloning, and 200ms streaming latency. Trained on 100k hours of English speech. [Docs](https://huggingface.co/canopylabs/orpheus-3b-0.1-ft) | SDK: Python
 - **[OuteTTS](https://github.com/edwko/OuteTTS)** – Extends any LLM with TTS via a pure-language-model approach. 0.6B and 1B variants. One-shot voice cloning, multilingual, no phoneme pre-processing required. Backends for CUDA, ROCm, Metal, Vulkan. [Docs](https://huggingface.co/OuteAI/OuteTTS-1.0-1B) | SDK: Python
@@ -135,7 +135,7 @@ Maintained by [Backblaze](https://www.backblaze.com).
 - **[LALAL.AI](https://www.lalal.ai)** – Commercial API for AI-powered stem separation (vocals, drums, bass, guitar, strings) and voice cloning. API v1 released Feb 2026 with OpenAPI spec and Python code examples. [Docs](https://www.lalal.ai/api/v1/docs/)
 - **[RealtimeTTS](https://github.com/KoljaB/RealtimeTTS)** – Python library for streaming TTS with minimal latency. Wraps OpenAI, ElevenLabs, Azure, Kokoro, Piper, Coqui, and 15+ other engines. Automatic fallback across engines. v0.6.0 released March 2026. SDK: Python
 - **[sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx)** – Offline, on-device speech toolkit covering TTS, speech recognition, VAD, and speaker diarization via ONNX Runtime, with bindings for many languages.
-- **[Silero VAD](https://github.com/snakers4/silero-vad)** – Pre-trained voice activity detection model for detecting speech in audio streams. SDK: Python (pip install silero-vad)
+- **[Silero VAD](https://github.com/snakers4/silero-vad)** – Pre-trained voice activity detection model for detecting speech in audio streams. Install with pip install silero-vad. SDK: Python
 
 ## Voice Agent Frameworks
 
@@ -144,7 +144,7 @@ Maintained by [Backblaze](https://www.backblaze.com).
 - **[Pipecat (Daily)](https://github.com/pipecat-ai/pipecat)** – Open-source Python framework for STT → LLM → TTS voice agent pipelines. Modular adapters for ElevenLabs, Cartesia, Deepgram, OpenAI, and more. [Docs](https://docs.pipecat.ai) | SDK: Python
 - **[LiveKit Agents](https://github.com/livekit/agents)** – Open-source framework for real-time voice AI agents with semantic turn detection. [Docs](https://docs.livekit.io) | SDK: JavaScript, Python, Swift, Android, Flutter, Go, Rust
 - **[Kyutai Unmute](https://github.com/kyutai-labs/unmute)** – Modular voice-chat system that wraps any text LLM with Kyutai's streaming speech-to-text and text-to-speech models over a WebSocket backend.
-- **[TEN Framework](https://github.com/TEN-framework/ten-framework)** – Open-source framework for real-time conversational voice AI agents. Licensed Apache 2.0 with added conditions, including no hosting on end-user devices and no competing offering to Agora's.
+- **[TEN Framework](https://github.com/TEN-framework/ten-framework)** – Open-source framework for real-time conversational voice AI agents. Apache 2.0 with added conditions: no hosting on end-user devices and no deployment that competes with Agora's offerings.
 - **[Vapi](https://vapi.ai)** – Managed voice AI agent platform. Abstracts STT/LLM/TTS orchestration. Integrates ElevenLabs, Deepgram, OpenAI, Anthropic. [Docs](https://docs.vapi.ai) | SDK: JavaScript, Python, Java, Swift
 
 ## Real-Time Audio Infrastructure
@@ -167,7 +167,7 @@ Maintained by [Backblaze](https://www.backblaze.com).
 - **[Modal](https://modal.com)** – Serverless Python-first GPU platform. Sub-second cold starts. [Docs](https://modal.com/docs/guide)
 - **[Replicate](https://replicate.com)** – Serverless model hosting for open-source audio models. [Docs](https://replicate.com/docs)
 - **[RunPod](https://www.runpod.io)** – GPU pods and serverless endpoints. REST, GraphQL, and CLI. [Docs](https://docs.runpod.io)
-- **[Together AI](https://www.together.ai)** – Serverless inference platform with text-to-speech endpoints (Kokoro-82M, Orpheus 3B, Cartesia Sonic) over REST and a WebSocket streaming API. [Docs](https://docs.together.ai/docs/inference/text-to-speech/overview)
+- **[Together AI](https://www.together.ai)** – Serverless inference platform with text-to-speech endpoints (e.g. Kokoro-82M, Orpheus 3B, Qwen3-TTS) over REST and a WebSocket streaming API. [Docs](https://docs.together.ai/docs/inference/text-to-speech/overview)
 
 ## Evaluation and Observability
 

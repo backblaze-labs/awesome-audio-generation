@@ -1115,11 +1115,13 @@
 
 - name: Google Lyria
   url: https://ai.google.dev/gemini-api/docs/music-generation
-  description: Music generation models in the Gemini API (Lyria 3 Clip preview for 30-second clips, Lyria 3.5 for full songs) producing 44.1 kHz stereo MP3 from text or images, plus Lyria RealTime for streaming. Python and JavaScript SDKs.
+  description: Music generation models in the Gemini API (Lyria 3 Clip and Lyria 3 Pro in preview, Lyria 3.5 for longer songs, experimental Lyria RealTime for streaming) producing 44.1 kHz stereo audio from text or images. Python, JavaScript, Go, and Java SDKs.
   category: music-and-sound-generation-apis
   sdks:
     - {language: Python}
     - {language: JavaScript}
+    - {language: Go}
+    - {language: Java}
   b2_integration: ""
   last_verified: 2026-11-30
 
@@ -1127,19 +1129,19 @@
 
 - name: Kyutai Pocket TTS
   url: https://github.com/kyutai-labs/pocket-tts
-  description: CPU-friendly text-to-speech with voice cloning and audio streaming, via pip install, a Python API, and a CLI. Supports English, French, German, Portuguese, Italian, Spanish, and Dutch.
+  description: CPU-friendly text-to-speech with voice cloning and audio streaming, via pip install pocket-tts, a Python API, and a CLI. Supports English, French, German, Portuguese, Italian, Spanish, and Dutch.
   category: open-source-tts-models
   github: kyutai-labs/pocket-tts
   license: MIT
   sdks:
-    - {language: Python (pip install pocket-tts)}
+    - {language: Python}
   b2_integration: ""
   last_verified: 2026-11-30
 
 - name: Higgs Audio
   url: https://github.com/boson-ai/higgs-audio
-  docs_url: https://docs.boson.ai/models/higgs-audio-tts/overview
-  description: Boson AI text-audio foundation models for expressive multi-speaker speech. Repo code (v2/v2.5) is Apache-2.0; v3 TTS weights and hosted API are separate, with v3 weights under a non-commercial license.
+  docs_url: https://docs.boson.ai/models/higgs-tts/overview
+  description: "Boson AI expressive multi-speaker speech models. Repo code is Apache-2.0; model weights are licensed separately (v2: Boson community license based on Llama 3; v3, now Higgs TTS 3: research and non-commercial). Hosted API available."
   category: open-source-tts-models
   github: boson-ai/higgs-audio
   license: Apache-2.0
@@ -1152,7 +1154,7 @@
 
 - name: TEN Framework
   url: https://github.com/TEN-framework/ten-framework
-  description: Open-source framework for real-time conversational voice AI agents. Licensed Apache 2.0 with added conditions, including no hosting on end-user devices and no competing offering to Agora's.
+  description: "Open-source framework for real-time conversational voice AI agents. Apache 2.0 with added conditions: no hosting on end-user devices and no deployment that competes with Agora's offerings."
   category: voice-agent-frameworks
   github: TEN-framework/ten-framework
   license: Apache-2.0 with additional conditions
@@ -1194,7 +1196,7 @@
 - name: Together AI
   url: https://www.together.ai
   docs_url: https://docs.together.ai/docs/inference/text-to-speech/overview
-  description: Serverless inference platform with text-to-speech endpoints (Kokoro-82M, Orpheus 3B, Cartesia Sonic) over REST and a WebSocket streaming API.
+  description: Serverless inference platform with text-to-speech endpoints (e.g. Kokoro-82M, Orpheus 3B, Qwen3-TTS) over REST and a WebSocket streaming API.
   category: gpu-cloud-providers
   b2_integration: ""
   last_verified: 2026-11-30
@@ -1236,11 +1238,11 @@
 
 - name: Silero VAD
   url: https://github.com/snakers4/silero-vad
-  description: Pre-trained voice activity detection model for detecting speech in audio streams.
+  description: Pre-trained voice activity detection model for detecting speech in audio streams. Install with pip install silero-vad.
   category: audio-processing
   github: snakers4/silero-vad
   license: MIT
   sdks:
-    - {language: Python (pip install silero-vad)}
+    - {language: Python}
   b2_integration: ""
   last_verified: 2026-11-30

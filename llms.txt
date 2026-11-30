@@ -49,6 +49,7 @@
 
 - [Beatoven.ai](https://www.beatoven.ai): Royalty-free background music from text/mood descriptions. REST API with Python SDK.
   - docs: https://github.com/Beatoven/public-api
+- [Google Lyria](https://ai.google.dev/gemini-api/docs/music-generation): Music generation models in the Gemini API (Lyria 3 Clip preview for 30-second clips, Lyria 3.5 for full songs) producing 44.1 kHz stereo MP3 from text or images, plus Lyria RealTime for streaming. Python and JavaScript SDKs.
 - [Soundraw](https://soundraw.io): Enterprise/B2B royalty-free music generation. Up to 1000 songs/month via API.
   - docs: https://discover.soundraw.io/api
 - [Stability AI (Stable Audio)](https://stability.ai/stable-audio): Commercial Stable Audio 2.5 model for music and sound generation. Also available on Replicate and fal.ai.
@@ -82,8 +83,11 @@
   - docs: https://huggingface.co/FunAudioLLM/CosyVoice2-0.5B
 - [Dia (Nari Labs)](https://github.com/nari-labs/dia): 1.6B-param dialogue TTS. Generates multi-speaker audio with nonverbal cues (laughter, sighs) in one pass. Voice cloning via audio prompt. Apache-2.0.
   - docs: https://huggingface.co/nari-labs/Dia-1.6B
+- [Higgs Audio](https://github.com/boson-ai/higgs-audio): Boson AI text-audio foundation models for expressive multi-speaker speech. Repo code (v2/v2.5) is Apache-2.0; v3 TTS weights and hosted API are separate, with v3 weights under a non-commercial license.
+  - docs: https://docs.boson.ai/models/higgs-audio-tts/overview
 - [IndexTTS](https://github.com/index-tts/index-tts): Zero-shot TTS with duration control and emotion-timbre disentanglement. IndexTTS-2 adds multilingual support (Chinese, English, Japanese, Spanish). Bilibili model license.
   - docs: https://index-tts.github.io/
+- [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts): CPU-friendly text-to-speech with voice cloning and audio streaming, via pip install, a Python API, and a CLI. Supports English, French, German, Portuguese, Italian, Spanish, and Dutch.
 - [MOSS-TTS (OpenMOSS)](https://github.com/OpenMOSS/MOSS-TTS): Open-source TTS model family (Apache-2.0). Five variants covering voice cloning, dialogue, voice design, realtime streaming, and sound effects. 20 languages; MOSS-TTS-Nano runs on 4 CPU cores. Launched Feb 2026.
   - docs: https://huggingface.co/collections/OpenMOSS/moss-tts-family
 - [Orpheus-TTS](https://github.com/canopyai/Orpheus-TTS): Llama-3B-based TTS with guided emotion tags (laughter, sighs, etc.), zero-shot voice cloning, and 200ms streaming latency. Trained on 100k hours of English speech.
@@ -155,6 +159,8 @@
 - [LALAL.AI](https://www.lalal.ai): Commercial API for AI-powered stem separation (vocals, drums, bass, guitar, strings) and voice cloning. API v1 released Feb 2026 with OpenAPI spec and Python code examples.
   - docs: https://www.lalal.ai/api/v1/docs/
 - [RealtimeTTS](https://github.com/KoljaB/RealtimeTTS): Python library for streaming TTS with minimal latency. Wraps OpenAI, ElevenLabs, Azure, Kokoro, Piper, Coqui, and 15+ other engines. Automatic fallback across engines. v0.6.0 released March 2026.
+- [sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx): Offline, on-device speech toolkit covering TTS, speech recognition, VAD, and speaker diarization via ONNX Runtime, with bindings for many languages.
+- [Silero VAD](https://github.com/snakers4/silero-vad): Pre-trained voice activity detection model for detecting speech in audio streams.
 
 ## Voice Agent Frameworks
 
@@ -162,6 +168,8 @@
   - docs: https://docs.pipecat.ai
 - [LiveKit Agents](https://github.com/livekit/agents): Open-source framework for real-time voice AI agents with semantic turn detection.
   - docs: https://docs.livekit.io
+- [Kyutai Unmute](https://github.com/kyutai-labs/unmute): Modular voice-chat system that wraps any text LLM with Kyutai's streaming speech-to-text and text-to-speech models over a WebSocket backend.
+- [TEN Framework](https://github.com/TEN-framework/ten-framework): Open-source framework for real-time conversational voice AI agents. Licensed Apache 2.0 with added conditions, including no hosting on end-user devices and no competing offering to Agora's.
 - [Vapi](https://vapi.ai): Managed voice AI agent platform. Abstracts STT/LLM/TTS orchestration. Integrates ElevenLabs, Deepgram, OpenAI, Anthropic.
   - docs: https://docs.vapi.ai
 
@@ -169,12 +177,16 @@
 
 - [LiveKit](https://livekit.io): Open-source WebRTC SFU (Go). Managed cloud available. Foundation for voice AI agents.
   - docs: https://docs.livekit.io
+- [Cloudflare Realtime](https://developers.cloudflare.com/realtime/): WebRTC SFU, TURN relay, and RealtimeKit meeting SDKs for web and mobile, with a WebSocket adapter for exchanging PCM audio with external services.
 - [Daily](https://www.daily.co): WebRTC audio/video API. Creator of Pipecat. Supports OpenAI Audio Models natively.
   - docs: https://docs.daily.co
+- [mediasoup](https://mediasoup.org): Open-source WebRTC SFU usable as a Node.js module or Rust crate, with client libraries for browsers and native apps.
 - [OpenAI Realtime API](https://platform.openai.com/docs/guides/realtime): Native speech-to-speech with GPT-4o. WebSocket and WebRTC. Audio streamed as base64 PCM chunks.
 
 ## GPU Cloud Providers
 
+- [Baseten](https://www.baseten.co): Model-serving platform whose model library includes Orpheus TTS and Whisper, deployed with the open-source Truss packaging framework.
+  - docs: https://www.baseten.co/library/
 - [CloudGPU](https://cloudgpu.app): GPU rental marketplace with a REST API and MCP server, plus guides for running open audio models such as Bark, XTTS-v2, Orpheus TTS and Stable Audio Open.
   - docs: https://cloudgpu.app/docs
 - [fal.ai](https://fal.ai): Serverless inference for generative media.
@@ -185,6 +197,8 @@
   - docs: https://replicate.com/docs
 - [RunPod](https://www.runpod.io): GPU pods and serverless endpoints. REST, GraphQL, and CLI.
   - docs: https://docs.runpod.io
+- [Together AI](https://www.together.ai): Serverless inference platform with text-to-speech endpoints (Kokoro-82M, Orpheus 3B, Cartesia Sonic) over REST and a WebSocket streaming API.
+  - docs: https://docs.together.ai/docs/inference/text-to-speech/overview
 
 ## Evaluation and Observability
 
@@ -192,6 +206,7 @@
 - [DNSMOS (Microsoft)](https://github.com/microsoft/DNS-Challenge): Deep Noise Suppression MOS. Non-intrusive perceptual quality metric for speech enhancement. P.835 framework. Also in torchmetrics.
 - [UTMOS](https://github.com/sarulab-speech/UTMOS22): MOS prediction system from UTokyo-Sarulab. Predicts Mean Opinion Score without human listeners. Pearson correlation ~0.82.
   - docs: https://arxiv.org/abs/2204.02152
+- [EVA](https://github.com/ServiceNow/eva): Open-source framework that scores multi-turn spoken voice-agent conversations on task accuracy and conversational experience, for cascaded and audio-native systems.
 - [Speech Arena (Artificial Analysis)](https://huggingface.co/spaces/ArtificialAnalysis/Speech-Arena-Leaderboard): Broader speech model leaderboard including latency, cost, and quality dimensions.
 - [TTS Arena (HuggingFace)](https://huggingface.co/spaces/TTS-AGI/TTS-Arena-V2): Community blind pairwise voting with Elo-style ranking. The most referenced human-preference benchmark for TTS.
   - docs: https://huggingface.co/blog/arena-tts

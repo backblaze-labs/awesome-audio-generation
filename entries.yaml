@@ -1246,3 +1246,14 @@
     - {language: Python}
   b2_integration: ""
   last_verified: 2026-11-30
+
+- name: WebCodecs Audio Visualizer Starter
+  url: https://audiovisualizeronline.com/
+  description: Zero-WASM browser-local WebCodecs audio visualizer toolkit and web app exporting synced MP4, 32-bit RGBA QuickTime MOV, WebM, GIF89a, and Cricut SVG.
+  category: audio-processing
+  github: soler-yang/webcodecs-audio-visualizer-starter
+  license: MIT
+  sdks:
+    - {language: JavaScript}
+  b2_integration: ""
+  last_verified: 2026-12-03

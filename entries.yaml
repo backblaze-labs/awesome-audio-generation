@@ -1125,6 +1125,17 @@
   b2_integration: ""
   last_verified: 2026-11-30
 
+- name: GenMagic
+  url: https://genmagic.co
+  docs_url: https://genmagic.co/developers
+  description: OpenAI-compatible REST API (/v1/audio/music, /v1/audio/speech) and remote MCP server for music generation with Google Lyria 3 and multi-voice text-to-speech.
+  category: music-and-sound-generation-apis
+  sdks:
+    - {language: JavaScript, url: https://www.npmjs.com/package/genmagic}
+    - {language: Python, url: https://pypi.org/project/genmagic/}
+  b2_integration: ""
+  last_verified: 2026-12-04
+
 # ---------------- Open Source TTS Models (expansion 2026-11-30) ----------------
 
 - name: Kyutai Pocket TTS

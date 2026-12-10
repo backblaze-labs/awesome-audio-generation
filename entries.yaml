@@ -903,6 +903,22 @@
   license: Apache-2.0
   b2_integration: ""
   last_verified: 2026-04-21
+- name: ReelCue
+  url: https://github.com/bmz404/ReelCue
+  description: "Open-source agent skill that scores a video from a reference: composes original music in the reference's style locally, times sound effects to on-screen actions, keeps dialogue, and outputs a full mix, music-only track and stems using CC0 and royalty-free samples. MIT."
+  category: templates-and-example-projects
+  github: bmz404/ReelCue
+  license: MIT
+  b2_integration: ""
+  last_verified: 2026-12-09
+
+
+
+
+
+
+
+
 
 # ---------------- Open Source Music and Audio Models (expansion 2026-04-21 sweep) ----------------
 

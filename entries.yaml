@@ -165,6 +165,13 @@
   category: text-to-speech-apis
   b2_integration: ""
   last_verified: 2026-03-01
+- name: MartLLM
+  url: https://martllm.com
+  docs_url: https://martllm.com/docs/media
+  description: Hosted MCP server and OpenAI-compatible API over a multi-vendor catalog with 61 audio and 78 music models; each call is quoted first and a max_cost ceiling refuses one priced above it.
+  category: text-to-speech-apis
+  b2_integration: ""
+  last_verified: 2026-12-23
 
 # ---------------- Music and Sound Generation APIs ----------------
 

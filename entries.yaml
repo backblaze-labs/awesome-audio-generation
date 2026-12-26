@@ -1098,6 +1098,17 @@
   b2_integration: ""
   last_verified: 2026-10-22
 
+- name: MartLLM
+  url: https://martllm.com
+  docs_url: https://martllm.com/docs/mcp
+  description: Prepaid marketplace API and MCP server for TTS, music and sound generation across several sellers, with a per-call price quote and ceiling before anything runs.
+  category: text-to-speech-apis
+  github: AL-Global-Org/martllm-mcp-local
+  license: MIT
+  tags: [mcp, marketplace]
+  b2_integration: ""
+  last_verified: 2026-12-26
+
 - name: CloudGPU
   url: https://cloudgpu.app
   docs_url: https://cloudgpu.app/docs

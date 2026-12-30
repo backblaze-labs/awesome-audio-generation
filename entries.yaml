@@ -584,6 +584,15 @@
   b2_integration: ""
   last_verified: 2026-03-01
 
+- name: VoiceAIEval
+  url: https://voiceaieval.com/
+  docs_url: https://voiceaieval.com/methodology/
+  description: Independent AI voice agent and speech API pricing benchmark and interactive 10,000-minute monthly bill calculator covering ElevenLabs, Vapi, Retell AI, Murf, Speechify, and self-hosted RunPod stacks.
+  category: evaluation-and-observability
+  github: Heavenbuildslab/voice-ai-pricing-benchmark
+  b2_integration: ""
+  last_verified: 2026-12-31
+
 # ---------------- Templates and Example Projects ----------------
 
 - name: Kokoro Web
